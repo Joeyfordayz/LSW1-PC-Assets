@@ -26,4 +26,7 @@ What works differently from 2.0:
 - The final hit splits on the exact cutscene it triggers, and a chapter splits only once.
 - Every room splits once per visit to its chapter.
 
-New options, both for NG+: reset only when New Game is chosen, and split on the Ruin wrong warps.
+New options:
+- For NG+: reset only when New Game is chosen, and split on the Ruin wrong warps.
+- For single levels and Episode RTA: start when START is pressed on the intro text.
+- For single Story levels: split when the outro ends, not when it starts.
