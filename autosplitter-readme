@@ -10,3 +10,20 @@ And finally an adjusted new game timer start so it only functions while on the m
 Have now fully updated the split on every room in any% toggle to work fully since it was half broken before.
 
 Added a start timer and end timer toggle for Minikit Rush and True Jedi Rush
+
+
+---3.0---
+One script now covers the retail PC game (patch 2), the Japanese PC game and the GameCube game in Dolphin, including Podrace. It finds out by itself which one is running, and every setting works on all of them.
+
+The settings are grouped by start, split, final hit and reset, with a tooltip on most of them. Hover over one to see what it is for.
+
+What works differently from 2.0:
+- Loading a save no longer starts the timer. Only New Game does.
+- Chapters split when you lose control, at the start of the outro or the fade to the results screen. Before, they waited for the results screen to load, so chapters with an outro split earlier now.
+- Every chapter does this, Dooku included, so the Dooku option is gone.
+- Free Play starts as the picture wipes to the level.
+- The Rush timer starts on Go, not about 2 seconds after the track loads.
+- The final hit splits on the exact cutscene it triggers, and a chapter splits only once.
+- Every room splits once per visit to its chapter.
+
+New options, both for NG+: reset only when New Game is chosen, and split on the Ruin wrong warps.
