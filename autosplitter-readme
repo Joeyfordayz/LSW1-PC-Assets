@@ -22,7 +22,7 @@ What works differently from 2.0:
 - Chapters split when you lose control, at the start of the outro or the fade to the results screen. Before, they waited for the results screen to load, so chapters with an outro split earlier now.
 - Every chapter does this, Dooku included, so the Dooku option is gone.
 - Free Play starts as the picture wipes to the level.
-- The Rush timer starts on Go, not about 2 seconds after the track loads.
+- The Rush timer starts as the picture wipes from the podrace intro to the track in Replay Story, not about 2 seconds after the track loads.
 - The final hit splits on the exact cutscene it triggers, and a chapter splits only once.
 - Every room splits once per visit to its chapter.
 
