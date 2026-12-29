@@ -15,18 +15,18 @@ Added a start timer and end timer toggle for Minikit Rush and True Jedi Rush
 ---3.0---
 One script now covers the retail PC game (patch 2), the Japanese PC game and the GameCube game in Dolphin, including Podrace. It finds out by itself which one is running, and every setting works on all of them.
 
-The settings are grouped by start, split, final hit and reset, with a tooltip on most of them. Hover over one to see what it is for.
+The settings are grouped by start, split, end of the run and reset, with a tooltip on most of them. Hover over one to see what it is for.
 
 What works differently from 2.0:
 - Loading a save no longer starts the timer. Only New Game does.
-- Chapters split when you lose control, at the start of the outro or the fade to the results screen. Before, they waited for the results screen to load, so chapters with an outro split earlier now.
-- Every chapter does this, Dooku included, so the Dooku option is gone.
+- Chapters split as the outro freezes and the picture starts to wipe to the results screen. Before, they waited for the results screen to load, so this is slightly earlier.
+- Nocuts Noships works without a setting. Chapters split as it goes on to the next one, and the vehicle chapters it skips don't split.
 - Free Play starts as the picture wipes to the level.
 - The Rush timer starts as the picture wipes from the podrace intro to the track in Replay Story, not about 2 seconds after the track loads.
-- The final hit splits on the exact cutscene it triggers, and a chapter splits only once.
+- The outros you can end a run on split on their exact cutscene, and a chapter splits only once.
 - Every room splits once per visit to its chapter.
 
 New options:
 - For NG+: reset only when New Game is chosen, and split on the Ruin wrong warps.
 - For single levels and Episode RTA: start when START is pressed on the intro text.
-- For single Story levels: split when the outro ends, not when it starts.
+- For 100% with the shop: end the run on the last purchase.
